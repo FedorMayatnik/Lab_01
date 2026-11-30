@@ -1,0 +1,47 @@
+.hero {
+    background-image: url("../images/image.png");
+    background-size: cover;
+    border-radius: var(--st_border_radius);
+    padding: 10%;
+    text-align: center;
+    margin-top: var(--st_margin);
+    margin-right: var(--st_margin);
+    margin-left: var(--st_margin);
+}
+
+.hero-subtitle {
+    color: #ffd166;
+    margin-top: 10px;
+    font-size: 48px; 
+}
+
+.advantages {
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: var(--st_border_radius);
+    padding: 5%;
+    text-align: left;
+    margin-top: var(--st_margin);
+    margin-right: var(--st_margin);
+    margin-left: var(--st_margin);;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    color: #333333;
+}
+
+.popular_products_box {
+    background-color: #ffd166;
+    padding: 3%;
+    text-align: center;
+    border-radius: var(--st_border_radius);
+    margin-top: var(--st_margin);
+    margin-right: 30%;
+    margin-left: 30%;
+    font-family: 'Rubik', sans-serif;
+    font-size: 40px;
+    text-shadow: 0 3px 10px rgba(20, 10, 50, 0.8);   
+}
+
+.popular_products {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(100px, 500px));
+    gap: 24px;
+}

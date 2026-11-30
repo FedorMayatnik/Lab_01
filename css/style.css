@@ -1,0 +1,48 @@
+:root { 
+    --st_margin: 15px;
+    --st_border_radius: 40px;
+}
+
+body {
+    background: linear-gradient(135deg, #f6d365 0%, #fda085 100%);                      
+    min-height: 100vh;
+}
+
+header {
+    text-align: center;
+    font-size: 64px; 
+    font-family: 'Rubik', sans-serif;
+    color: #fff8e7;
+    text-shadow: 0 3px 10px rgba(20, 10, 50, 0.8);   
+}
+
+nav {
+    border-radius: var(--st_border_radius);
+    background-color: rgba(255, 255, 255, 0.75);
+    margin-top: var(--st_margin);
+    margin-right: var(--st_margin);
+    margin-left: var(--st_margin);
+    padding: 15%;
+}
+
+.product_card {
+    border-radius: var(--st_border_radius);
+    background-color: rgba(255, 255, 255, 0.75);
+    margin-top: var(--st_margin);
+    margin-right: var(--st_margin);
+    margin-left: var(--st_margin);
+    margin-bottom: var(--st_margin);
+    padding: 5%;
+    max-height: 300px;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    text-align: center;
+    font-size: larger;
+}
+
+.product_card_img {
+    object-fit: cover;
+    width: 100%;
+    max-height: 85%;
+    border-radius: var(--st_border_radius);
+}
+
