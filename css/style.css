@@ -55,3 +55,7 @@ nav {
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
     text-align: center;
 }
+
+button {
+    border-radius: var(--st_border_radius);
+}
