@@ -17,10 +17,12 @@ main {
 
 .product_info {
     font-family: 'Inter', sans-serif;
+    text-align: justify; 
 }
 
 .product_btn {
     transform: scale(1.5);
     position: relative;
     left: 10%;
+    top: 3%;
 }

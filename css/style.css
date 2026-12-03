@@ -59,3 +59,20 @@ nav {
 button {
     border-radius: var(--st_border_radius);
 }
+
+.nav-list {
+    font-family: Arial, Helvetica, sans-serif; 
+    font-size: 20px;
+    gap: 24px;
+    display: flex;
+    justify-content: center;
+}
+
+.nav_link {
+    color: #4a4a4a;
+    text-decoration: none;
+}
+
+.active {
+    color: #dd00ff;
+}
