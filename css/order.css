@@ -1,0 +1,62 @@
+.order_box {
+  background-color: #fff5eb;
+  border: 2px solid #ff9980;
+  border-radius: 20px;
+  padding: 30px;
+  max-width: 500px;
+  margin: 30px auto;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  font-family: sans-serif;
+}
+
+.order_box h2 {
+  text-align: center;
+  color: #555;
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+.form_group {
+  margin-bottom: 15px;
+}
+
+.form_group label {
+  margin-bottom: 5px;
+  color: #666;
+  font-size: 14px;
+}
+
+.form_group input, 
+.form_group select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-sizing: border-box;
+  font-size: 16px;
+}
+
+.form_group input:focus, 
+.form_group select:focus {
+  border-color: #ba55d3;
+  outline: none;
+}
+
+/* Кнопка отправки формы */
+.submit_btn {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #8a2be2, #ba55d3);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.submit_btn:hover {
+  opacity: 0.8;
+}

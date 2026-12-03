@@ -1,0 +1,78 @@
+:root { 
+    --st_margin: 15px;
+    --st_border_radius: 40px;
+}
+
+.box {
+    margin-top: var(--st_margin);
+    margin-right: var(--st_margin);
+    margin-left: var(--st_margin);
+    border-radius: var(--st_border_radius);
+}
+
+body {
+    background: linear-gradient(135deg, #f6d365 0%, #fda085 100%);                      
+    min-height: 100vh;
+}
+
+header {
+    text-align: center;
+    font-size: 64px; 
+    font-family: 'Rubik', sans-serif;
+    color: #fff8e7;
+    text-shadow: 0 3px 10px rgba(20, 10, 50, 0.8);   
+}
+
+nav {
+    border-radius: var(--st_border_radius);
+    background-color: rgba(255, 255, 255, 0.75);
+    padding: 10%;
+}
+
+.product_card {
+    border-radius: var(--st_border_radius);
+    background-color: rgba(255, 255, 255, 0.75);
+    padding: 5%;
+    max-height: 300px;
+    font-family: 'Manrope', sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    text-align: center;
+    font-size: larger;
+}
+
+.product_card_img {
+    object-fit: cover;
+    width: 100%;
+    max-height: 200px;
+    border-radius: var(--st_border_radius);
+}
+
+.hat {
+    border-radius: var(--st_border_radius);
+    background: linear-gradient(135deg, #3818B5 0%, #864E96 50%, #E0B483 100%);
+    padding: 1%;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    text-align: center;
+}
+
+button {
+    border-radius: var(--st_border_radius);
+}
+
+.nav-list {
+    font-family: Arial, Helvetica, sans-serif; 
+    font-size: 20px;
+    gap: 24px;
+    display: flex;
+    justify-content: center;
+}
+
+.nav_link {
+    color: #4a4a4a;
+    text-decoration: none;
+}
+
+.active {
+    color: #dd00ff;
+}
